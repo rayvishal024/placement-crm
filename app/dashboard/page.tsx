@@ -76,7 +76,7 @@ export default async function DashboardPage() {
                          </h2>
 
                          {recentApplications.map(
-                              (application) => (
+                              (application : any) => (
                                    <p key={application.id}>
                                         {
                                              application.company
@@ -94,7 +94,7 @@ export default async function DashboardPage() {
                          </h2>
 
                          {upcomingInterviews.map(
-                              (interview) => (
+                              (interview : any) => (
                                    <p key={interview.id}>
                                         {
                                              interview.company
